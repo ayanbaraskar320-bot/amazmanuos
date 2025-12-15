@@ -1,0 +1,2 @@
+# amazmanuos
+a management dashboard
